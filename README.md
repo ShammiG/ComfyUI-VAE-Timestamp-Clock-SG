@@ -2,7 +2,9 @@
 Shows Total Time Taken Only for the VAE Decode. Also shows the Timestamps for VAE start/stop.              
 Can be used with my Automatic Clock intiliazation node: [ComfyUI-Show-Clock-in-CMD-Console-SG](https://github.com/ShammiG/ComfyUI-Show-Clock-in-CMD-Console-SG)
                 
-Since VAE decode in video workflows takes so much time, whereas VAE decode of Image-only workflows takes only a few seconds, so it doesn't make sense to add it globally like the [ComfyUI-Show-Clock-in-CMD-Console-SG](https://github.com/ShammiG/ComfyUI-Show-Clock-in-CMD-Console-SG) node for every workflow.      
+Since VAE decode in video workflows takes so much time, whereas VAE decode of Image-only workflows takes only a few seconds, so it doesn't make sense to add it globally like the [ComfyUI-Show-Clock-in-CMD-Console-SG](https://github.com/ShammiG/ComfyUI-Show-Clock-in-CMD-Console-SG) node for every workflow.         
+
+So this node kind had to be its own thing, add to any workflow you want without cluttering the Console too much.
 
 <img width="1920" height="400" alt="pc" src="https://github.com/user-attachments/assets/ce2c4084-e95c-4950-b6b8-01fe536c0197" />
 <br>
